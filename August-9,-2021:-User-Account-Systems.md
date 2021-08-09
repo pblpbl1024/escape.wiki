@@ -1,0 +1,3 @@
+![login](https://github.com/pblpbl1024/escape/blob/main/screenshots/Escape%202021-08-09%202_05_19%20PM.png)
+
+This post marks the beginning of the implementation of a user account system, complete with login, register, and profile components. Users will be able to register for an account which will allow them to submit scores to a leaderboard and even upload their own levels using a level editor (which is planned to be added to the game). This is all possible with the many useful technologies of Firebase, including Firebase Authentication, Cloud Firestore, and Firebase Functions.
