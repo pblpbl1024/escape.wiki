@@ -1,1 +1,1 @@
-Welcome to the escape wiki!
+Welcome to the escape blog! Here you will find posts about all updates and future plans for the game.
