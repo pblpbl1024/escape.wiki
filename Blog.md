@@ -1,0 +1,1 @@
+Welcome to the blog section for Escape! Here, you will find all posts about updates and future plans for the game.
